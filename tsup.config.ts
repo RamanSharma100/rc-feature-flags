@@ -4,7 +4,7 @@ export default defineConfig({
   dts: true,
   clean: true,
   minify: true,
-  sourcemap: true,
+  sourcemap: false,
   splitting: false,
   minifySyntax: true,
   format: ['cjs', 'esm'],

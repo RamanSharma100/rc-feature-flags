@@ -1,6 +1,6 @@
 {
   "name": "rc-feature-flags",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Ultra-lightweight, type-safe feature flags for React using TypeScript Declaration Merging.",
   "license": "ISC",
   "author": "Raman Sharma",
@@ -16,7 +16,9 @@
     }
   },
   "files": [
-    "dist",
+    "dist/index.js",
+    "dist/index.cjs",
+    "dist/index.d.ts",
     "README.md",
     "LICENSE"
   ],
