@@ -1,0 +1,12 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "noEmit": true,
+    "paths": {
+      "rc-feature-flags": ["../../src/index.ts"],
+      "@/*": ["../../src/*"]
+    }
+  },
+  "include": ["./**/*"]
+}
